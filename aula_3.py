@@ -100,3 +100,30 @@ personagens = [guerreiro, mago, arqueiro]
 
 
 combate (mago, guerreiro)
+
+
+
+
+
+
+# Resumo da Aula — Programação Orientada a Objetos (POO)
+# Herança
+# Reutilização e especialização de código.
+# Uma classe pode herdar atributos e métodos de outra.
+# Subclasses
+# Classes filhas que herdam da classe base.
+# Podem ter atributos e métodos exclusivos.
+# Sobrescrita (override)
+# A subclasse pode reescrever um método da classe base.
+# Mantém o mesmo nome do método, mas com comportamento diferente.
+# Polimorfismo
+# Mesma interface (ex: método atacar()),
+# Comportamentos diferentes em cada classe.
+# O Python decide qual método executar em tempo de execução.
+# Mini-jogo (Combate)
+# Aplicação prática de todos os conceitos estudados:
+# herança
+# subclasses
+# sobrescrita
+# polimorfismo
+# Uso de funções, laços (while) e aleatoriedade (random).
